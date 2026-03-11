@@ -164,8 +164,13 @@ The observability UI now runs on a minimal Phoenix stack:
 
 - `lib/`: application code and Mix tasks
 - `test/`: ExUnit coverage for runtime behavior
+- `docs/`: focused implementation guides and supporting references
 - `WORKFLOW.md`: in-repo workflow contract used by local runs
 - `../.codex/`: repository-local Codex skills and setup helpers
+
+## Focused Guides
+
+- [AWS cost optimization examples](docs/aws_cost_optimization_examples.md)
 
 ## Testing
 

@@ -34,6 +34,9 @@ help with the setup:
 > Set up Symphony for my repository based on
 > https://github.com/openai/symphony/blob/main/elixir/README.md
 
+Focused example guides live under [`elixir/docs`](elixir/docs), including
+[AWS cost optimization examples](elixir/docs/aws_cost_optimization_examples.md).
+
 ---
 
 ## License
