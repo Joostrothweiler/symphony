@@ -36,6 +36,15 @@ help with the setup:
 
 ---
 
+## Contributing
+
+For documentation-only updates, use this lightweight flow:
+
+1. Create a branch from `main`.
+2. Make the README/docs changes.
+3. Verify the change with `git diff -- README.md`.
+4. Open a PR and link the related issue.
+
 ## License
 
 This project is licensed under the [Apache License 2.0](LICENSE).
