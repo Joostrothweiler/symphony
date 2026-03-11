@@ -1,38 +1,50 @@
 # Symphony
 
-Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage
-work instead of supervising coding agents.
+Symphony turns project work into isolated implementation runs so teams can steer outcomes instead
+of supervising every coding session.
+
+## TL;DR
+
+- Watch a work queue (for example, Linear) for ready tasks.
+- Launch one isolated implementation run per task.
+- Return reviewer-ready proof (test results, PR feedback, and validation artifacts).
+- Land changes safely after approval.
 
 [![Symphony demo video preview](.github/media/symphony-demo-poster.jpg)](.github/media/symphony-demo.mp4)
 
-_In this [demo video](.github/media/symphony-demo.mp4), Symphony monitors a Linear board for work and spawns agents to handle the tasks. The agents complete the tasks and provide proof of work: CI status, PR review feedback, complexity analysis, and walkthrough videos. When accepted, the agents land the PR safely. Engineers do not need to supervise Codex; they can manage the work at a higher level._
+In this [demo video](.github/media/symphony-demo.mp4), Symphony watches a Linear board, dispatches
+one run per task, and returns proof of work such as CI status, PR feedback, and walkthrough
+artifacts.
 
 > [!WARNING]
-> Symphony is a low-key engineering preview for testing in trusted environments.
+> Symphony is an early engineering preview. Use it only in trusted environments.
 
 ## Running Symphony
 
 ### Requirements
 
-Symphony works best in codebases that have adopted
-[harness engineering](https://openai.com/index/harness-engineering/). Symphony is the next step --
-moving from managing coding agents to managing work that needs to get done.
+TL;DR: Symphony works best in repositories that already have
+[harness engineering](https://openai.com/index/harness-engineering/).
 
-### Option 1. Make your own
+If your team already runs reliable automation for code changes, Symphony adds task-level
+orchestration: intake from a work queue, tracked execution, and reviewer-ready output.
 
-Tell your favorite coding agent to build Symphony in a programming language of your choice:
+### Option 1. Build your own implementation
 
-> Implement Symphony according to the following spec:
-> https://github.com/openai/symphony/blob/main/SPEC.md
+TL;DR: Use [SPEC.md](SPEC.md) as the source of truth for a custom implementation.
+
+Use this path when you want full control over runtime behavior and integrations:
+
+1. Read [SPEC.md](SPEC.md) end-to-end.
+2. Implement the required orchestration behaviors in your language and stack.
+3. Validate the implementation against the scenarios defined in the spec.
 
 ### Option 2. Use our experimental reference implementation
 
-Check out [elixir/README.md](elixir/README.md) for instructions on how to set up your environment
-and run the Elixir-based Symphony implementation. You can also ask your favorite coding agent to
-help with the setup:
+TL;DR: This is the fastest path to run Symphony today.
 
-> Set up Symphony for my repository based on
-> https://github.com/openai/symphony/blob/main/elixir/README.md
+Check out [elixir/README.md](elixir/README.md) for setup and run instructions for the Elixir-based
+reference implementation.
 
 ---
 
